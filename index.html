@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>功夫之星武道馆 - 全员通讯录</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .update-time {
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #764ba2;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        thead {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        th {
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        tbody tr:hover {
+            background-color: #f5f5f5;
+            transition: background-color 0.3s;
+        }
+        
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .contact-table td a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-table td a:hover {
+            text-decoration: underline;
+        }
+        
+        .summary {
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 40px;
+            font-size: 1.2em;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            table {
+                font-size: 0.9em;
+            }
+            
+            th, td {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🥋 功夫之星武道馆 - 全员通讯录</h1>
+        <p class="update-time" id="updateTime">最后更新：加载中...</p>
+        
+        <h2>📍 惠山区省锡中店</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>序号</th>
+                    <th>姓名</th>
+                    <th>工作手机</th>
+                    <th>私人手机</th>
+                    <th>职务</th>
+                    <th>入职时间</th>
+                    <th>短号</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>于玺</td><td>17312793472</td><td>13338770160</td><td>校长</td><td>2017</td><td>603</td></tr>
+                <tr><td>2</td><td>代梦瑞</td><td>1811570931</td><td>17702545722</td><td>教学主管</td><td>44470</td><td>607</td></tr>
+                <tr><td>3</td><td>王慈官</td><td>18115772053</td><td>18265090415</td><td>示范团团长</td><td>44256</td><td>606</td></tr>
+                <tr><td>4</td><td>程瑞胜</td><td>18012399159</td><td>17806118936</td><td>搏击教练</td><td>2023-10-10</td><td>无</td></tr>
+                <tr><td>5</td><td>慕冬艳</td><td>18068374379</td><td>15097270807</td><td>体适能教练</td><td>2025-08-01</td><td>无</td></tr>
+                <tr><td>6</td><td>李嘉炜</td><td>15370239109</td><td>18751567001</td><td>初级教练</td><td>2026.2</td><td>602</td></tr>
+                <tr><td>7</td><td>杜超</td><td>-</td><td>17351512128</td><td>搏击高级教练</td><td>-</td><td>无</td></tr>
+            </tbody>
+        </table>
+        
+        <h2>📍 惠山体育馆店</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>序号</th>
+                    <th>姓名</th>
+                    <th>工作手机</th>
+                    <th>私人手机</th>
+                    <th>职务</th>
+                    <th>入职时间</th>
+                    <th>短号</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>杜兴国</td><td>17351489679</td><td>18803745291</td><td>校长</td><td>2019.1</td><td>604</td></tr>
+                <tr><td>2</td><td>程龙</td><td>18115773507</td><td>18012766661</td><td>人事财务主管</td><td>-</td><td>666</td></tr>
+                <tr><td>3</td><td>徐梦丽</td><td>18068271830</td><td>15061752503</td><td>副校长</td><td>2024.6.3</td><td>612</td></tr>
+                <tr><td>4</td><td>刘博</td><td>17715698701</td><td>18342857205</td><td>教学主管</td><td>2023.4</td><td>611</td></tr>
+                <tr><td>5</td><td>张翠波</td><td>-</td><td>18860903817</td><td>武术高级教练</td><td>-</td><td>-</td></tr>
+            </tbody>
+        </table>
+        
+        <h2>📍 锡山区天一体育馆店</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>序号</th>
+                    <th>姓名</th>
+                    <th>工作手机</th>
+                    <th>私人手机</th>
+                    <th>职务</th>
+                    <th>入职时间</th>
+                    <th>短号</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>李华鹏</td><td>18014189679</td><td>18018319433</td><td>副校长</td><td>2021-01-16</td><td>605</td></tr>
+                <tr><td>2</td><td>邹思理</td><td>18115771657</td><td>15651513399</td><td>教学主管</td><td>2024-09-16</td><td>886</td></tr>
+            </tbody>
+        </table>
+        
+        <h2>📞 总部联系方式</h2>
+        <table class="contact-table">
+            <thead>
+                <tr>
+                    <th>项目</th>
+                    <th>联系方式</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>客服电话</td><td><a href="tel:18012766661">18012766661</a></td></tr>
+                <tr><td>微信号</td><td>39392376</td></tr>
+                <tr><td>咨询热线</td><td><a href="tel:0510-82405444">0510-82405444</a></td></tr>
+            </tbody>
+        </table>
+        
+        <div class="summary">
+            📊 统计：3个校区，14名员工
+        </div>
+    </div>
+    
+    <script>
+        // 设置更新时间
+        document.getElementById('updateTime').textContent = '最后更新：' + new Date().toLocaleString('zh-CN');
+    </script>
+</body>
+</html>
